@@ -1,0 +1,1 @@
+hi guys, this is how we are going to study git and github.
